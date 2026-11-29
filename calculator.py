@@ -1,6 +1,7 @@
 #funkcja dodawania
 def add(a,b):
     return a+b
+#funkcja odejmowania
 def substract(a,b):
     return a-b
 def multiply(a,b):
